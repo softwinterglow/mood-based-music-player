@@ -1,0 +1,21 @@
+.env
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs & OS/editor files
+logs/
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.freebuff/
